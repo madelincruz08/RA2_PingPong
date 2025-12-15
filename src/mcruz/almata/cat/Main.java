@@ -9,6 +9,8 @@ public class Main {
 		
 		ping.start();
 		pong.start();
+		
+		//Revisado para la docuemntacion final
 
 	}
 
