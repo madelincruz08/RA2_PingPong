@@ -10,8 +10,10 @@ public class Main {
 		ping.start();
 		pong.start();
 		
-		//Revisado para la docuemntacion final
-
+		System.out.println("Revisado para la docuemntacion final en Git");
+		
+		
+		
 	}
 
 }
